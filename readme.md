@@ -42,7 +42,7 @@ Aplicação de linha de comando (CLI) desenvolvida em **Python** para consulta a
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Hydrechurgelmahoungoumbouaka/ConsultaCEPs
    cd ConsultaCEPs
    ```
 
