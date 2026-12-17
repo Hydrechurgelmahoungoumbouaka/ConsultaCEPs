@@ -1,0 +1,39 @@
+﻿cep;logradouro;numero;complemento;bairro;localidade;uf
+29075-080;Rua José Alves;141;Apt 101;Goiabeiras;Vitória;ES
+29060-010;Rua Aristóbulo Barbosa Leão;450;Bloco B, Apt 302;Jardim da Penha;Vitória;ES
+29055-240;Avenida Saturnino de Brito;1280;Sala 504;Praia do Canto;Vitória;ES
+29055-050;Avenida Nossa Senhora da Penha;714;Loja 02;Santa Helena;Vitória;ES
+29010-001;Avenida Jerônimo Monteiro;300;;Centro;Vitória;ES
+29010-120;Rua Duque de Caxias;85;Sobreloja;Centro;Vitória;ES
+29015-000;Rua Sete de Setembro;210;Apt 401;Centro;Vitória;ES
+29045-402;Avenida Nossa Senhora da Penha;1500;Torre Norte;Santa Luíza;Vitória;ES
+29056-030;Rua Mary Ubirajara;112;Cobertura;Santa Lúcia;Vitória;ES
+29065-050;Avenida Alziro Zarur;78;Casa 01;Mata da Praia;Vitória;ES
+29070-150;Avenida Presidente Costa e Silva;340;Bloco A;República;Vitória;ES
+29090-160;Avenida José Maria Vivácqua Santos;2200;Sala 110;Jardim Camburi;Vitória;ES
+29101-010;Avenida Antônio Gil Vellozo;85;Casa 02;Praia da Costa;Vila Velha;ES
+29101-300;Rua São Paulo;1040;Apt 1204;Praia da Costa;Vila Velha;ES
+29102-020;Rodovia do Sol;510;Loja 05;Praia de Itaparica;Vila Velha;ES
+29106-010;Avenida Ministro Salgado Filho;290;Apt 203;Soteco;Vila Velha;ES
+29140-130;Avenida Mário Gurgel;415;Fundos;Jardim América;Cariacica;ES
+29150-000;Avenida Florentino Avidos;890;Sala 01;Itacibá;Cariacica;ES
+29160-790;Avenida José Moreira Martins Rato;1320;Bloco C;De Fátima;Serra;ES
+29164-010;Rua Acácio Godim;60;Casa;Jardim Limoeiro;Serra;ES
+29165-130;Avenida Central;775;Apt 501;Parque Residencial Laranjeiras;Serra;ES
+29200-260;Rua Joaquim da Silva Lima;190;Apt 304;Centro;Guarapari;ES
+29215-005;Avenida Padre José de Anchieta;430;Bloco 2;Muquiçaba;Guarapari;ES
+01001-000;Praça da Sé;100;Andar 10;Sé;São Paulo;SP
+01310-100;Avenida Paulista;1578;Conjunto 42;Bela Vista;São Paulo;SP
+04538-132;Avenida Brigadeiro Faria Lima;3500;Torre B;Itaim Bibi;São Paulo;SP
+20040-020;Praça Pio X;50;Sala 1201;Centro;Rio de Janeiro;RJ
+22041-001;Avenida Atlântica;840;Apt 602;Copacabana;Rio de Janeiro;RJ
+30130-001;Avenida Afonso Pena;610;Sala 305;Centro;Belo Horizonte;MG
+30140-071;Rua dos Aimorés;1120;Loja 04;Boa Viagem;Belo Horizonte;MG
+50010-000;Avenida Guararapes;310;Sala 202;Santo Antônio;Recife;PE
+60060-440;Avenida Almirante Barroso;950;Apt 901;Praia de Iracema;Fortaleza;CE
+70040-010;SBN Quadra 1;1;Bloco A;Asa Norte;Brasília;DF
+80010-000;Rua José Loureiro;480;Conjunto 15;Centro;Curitiba;PR
+88015-200;Avenida Rio Branco;720;Apt 704;Centro;Florianópolis;SC
+90010-270;Rua Riachuelo;195;Sala 803;Centro Histórico;Porto Alegre;RS
+29047-500;Rua Doutor Arlindo Sodré;340;Apt;Itararé;Vitória;ES
+29060-010;Rua Aristóbulo Barbosa Leão;204;casa;Jardim da Penha;Vitória;ES
